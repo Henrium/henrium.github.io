@@ -1,25 +1,18 @@
-- title: Teaching
-  type: time_table
-  contents:
-    - title: <a href="https://cirtl.net/learning-outcomes/" style="color:inherit;">CIRTL Associate</a>
-      institution: <a href="https://searle.northwestern.edu/" style="color:inherit;">Searle Center for Advancing Learning and Teaching</a>
-      year: 2025
-
-    - title: <a href="https://www.mccormick.northwestern.edu/materials-science/academics/courses/descriptions/358.html" style="color:inherit;">Modeling and Simulation in Materials Science</a>
-      institution: Teaching Assistant, Northwestern (MSE 358)
-      year: 2023
-      description:
-        - Hosted lectures on materials informatics and high-performance computing.
-        - Redesigned lab assignments in Jupyter and <a href="https://wiki.fysik.dtu.dk/ase/index.html">ASE</a>.
-
-    - title: Probability and Statistics
-      institution: Peer Mentor, SJTU (MATH 119)
-      year: 2017
-
-
 - title: Industry Experiences
   type: time_table
   contents:
+    - title: Member of Technical Staff
+      institution: Xiaomi Technology
+      year: 2026-Now
+      description:
+        - Expand ML models for electrolytes from property to multi-scale performance.
+        - Agentic AI for scientific reasoning, decision making, and autonomous experimentation.
+    - title: Senior AI Engineer
+      institution: CATL Hong Kong Research Institute
+      year: 2025-26
+      description:
+        - Build foundation models for battery electrolyte property learning and design.
+        - Leverage AI and high-throughput experiments to develop Li metal battery electrolytes.
     - title: Research Intern
       institution: <a href="https://merl.com" style="color:inherit;">Mitsubishi Electric Research Laboratories</a>
       year: 2023
@@ -31,11 +24,25 @@
   type: map
   contents:
     - name: Chair
-      value: NeurIPS AI for Science workshop area chair
+      value: NeurIPS, ICML AI for Science workshop area chair
     - name: Reviewer
-      value: Machine Learning Science and Technology, European Physical Journal, Neural Computing & Applications, MRS Advances, ISA Transactions, MethodsX, Journal of Open Source Software; NeurIPS (top reviewer), ICLR, ICML, AAAI, IDETC-CIE, AI4Mat Workshop, ICEM
-    - name: Assistant
-      value: 2025 MRS Spring Meeting symposium assistant
+      value: JOM, Machine Learning Science and Technology, European Physical Journal, Neural Computing & Applications, MRS Advances, ISA Transactions, ...; NeurIPS (top reviewer), ICLR, ICML, AAAI, IDETC-CIE, ICEM
+
+
+- title: Teaching
+  type: time_table
+  contents:
+    - title: <a href="https://cirtl.net/learning-outcomes/" style="color:inherit;">CIRTL Associate</a>
+      institution: <a href="https://searle.northwestern.edu/" style="color:inherit;">Searle Center for Advancing Learning and Teaching</a>
+      year: 2025
+
+    - title: <a href="https://www.mccormick.northwestern.edu/materials-science/academics/courses/descriptions/358.html" style="color:inherit;">Modeling and Simulation in Materials Science</a>
+      institution: Teaching Assistant, Northwestern (MSE 358)
+      year: 2023
+     
+    - title: Probability and Statistics
+      institution: Peer Mentor, SJTU (MATH 119)
+      year: 2017
 
 
 - title: Outreach
@@ -43,8 +50,7 @@
   contents:
     - title: Co-Organizer, <a href="https://www.nico.northwestern.edu/news-events/nico-reading-group.html" style="color:inherit;">NICO Reading Group</a>
       items:
-        - Organize discussions on fundamental and state-of-the-art AI methods with applications in various domains.
-        - Participated by students and scholars from university, community college, and industry.
+        - Students and scholars from university, community college, and industry come to discuss fundamental and frontier AI methods with applications in various domains.
     - title: Volunteer, <a href="https://www.iinano.org/education/scoutnanoday/" style="color:inherit;">All Scout Nano Day</a>
       items:
         - A program for kids and parents to visit Northwestern’s campus to delve into the exciting field of nanotechnology.
